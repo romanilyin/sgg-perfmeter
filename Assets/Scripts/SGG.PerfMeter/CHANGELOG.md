@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026.12.21-1
+
+- On Windows, check free space on the actual destination folder before capturing RenderDoc, saving a Graphics State Collection or taking a Memory Profiler snapshot, without Unity Mono probing unrelated drives. Existing minimum free-space checks remain in place; unavailable space information still stops the capture.
+
 ## 2026.11.13-1
 
 - Add standalone **SGG > Perfmeter > Frame Debugger Export** for an already enabled local Editor capture on Unity 6000.6.8f1 / Windows / D3D12. Save bounded JSON/CSV, optional shader properties and SHA-256 manifests with explicit partial/unavailable results and ownership-safe selection restoration.
