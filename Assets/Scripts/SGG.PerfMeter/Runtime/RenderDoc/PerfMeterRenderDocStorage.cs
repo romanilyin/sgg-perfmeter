@@ -2217,7 +2217,7 @@ namespace SGG.PerfMeter
 					throw new IOException("Storage drive is unavailable.");
 				}
 
-				return new DriveInfo(driveRoot).AvailableFreeSpace;
+				return PerfMeterStorageFreeSpace.GetAvailableBytes(path);
 			}
 		}
 

@@ -433,7 +433,7 @@ namespace SGG.PerfMeter
 					return false;
 				}
 
-				availableFreeDiskBytes = new DriveInfo(driveRoot).AvailableFreeSpace;
+				availableFreeDiskBytes = PerfMeterStorageFreeSpace.GetAvailableBytes(_graphicsStateCollectionRoot);
 				if (availableFreeDiskBytes < Math.Max(0L, minimumFreeDiskBytes))
 				{
 					error = "insufficient_free_disk_space";

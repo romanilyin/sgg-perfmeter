@@ -372,7 +372,7 @@ namespace SGG.PerfMeter
 				}
 
 				string driveRoot = Path.GetPathRoot(_snapshotRoot);
-				availableFreeDiskBytes = string.IsNullOrEmpty(driveRoot) ? 0L : new DriveInfo(driveRoot).AvailableFreeSpace;
+				availableFreeDiskBytes = string.IsNullOrEmpty(driveRoot) ? 0L : PerfMeterStorageFreeSpace.GetAvailableBytes(_snapshotRoot);
 				if (availableFreeDiskBytes < minimumFreeDiskBytes)
 				{
 					error = "insufficient_free_disk_space";
